@@ -1,16 +1,31 @@
-## Hi there 👋
+# Weegley — Windows utilities
 
-<!--
-**Weegley/Weegley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I develop practical, free and open-source Windows utilities focused on simple workflows and local processing.
 
-Here are some ideas to get you started:
+## Drop&Resize — Free Batch Image Resizer for Windows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Resize multiple photos with reusable profiles and parallel processing. Drag original images into the application, then drag the resized files directly into Explorer, Outlook or another application. An alternative to QPR and TinyPic, with no cloud uploads.
+
+[Official website](https://weegley.github.io/Drop-Resize/) · [Download](https://github.com/Weegley/Drop-Resize/releases/latest) · [Source code](https://github.com/Weegley/Drop-Resize)
+
+<a href="https://weegley.github.io/Drop-Resize/"><img src="https://weegley.github.io/Drop-Resize/assets/drop-resize-screenshot.png" width="440" alt="Drop&Resize batch image resizer with reusable profiles and photo previews"></a>
+
+## DiskPrep — DiskPart GUI for WinPE and Windows Setup
+
+A portable graphical interface for Microsoft DiskPart. Prepare GPT and MBR disks, create and resize supported partitions, and optionally select the installation target for unattended Windows Setup or Ventoy. Native x86 and x64 executables, with no external runtime required.
+
+[Official website](https://weegley.github.io/Diskprep/) · [Download](https://github.com/Weegley/Diskprep/releases/latest) · [Source code](https://github.com/Weegley/Diskprep)
+
+<a href="https://weegley.github.io/Diskprep/"><img src="https://weegley.github.io/Diskprep/screenshot.webp" width="440" alt="DiskPrep DiskPart GUI with a graphical GPT partition map in WinPE"></a>
+
+## NanoBin — Recycle Bin Monitor and Automatic Cleaner for Windows
+
+A lightweight Windows system tray utility that monitors the Recycle Bin, displays its file count and total size, and automatically empties it when a configurable size threshold is exceeded. Includes cleanup notifications and English and Russian localization.
+
+[Releases](https://github.com/Weegley/NanoBin/releases) · [Source code and documentation](https://github.com/Weegley/NanoBin)
+
+<a href="https://github.com/Weegley/NanoBin"><img src="https://github.com/user-attachments/assets/e4ae68eb-f625-4fe7-87b1-708765870720" width="340" alt="NanoBin Windows Recycle Bin monitor and automatic cleanup settings"></a>
+
+---
+
+Bug reports, suggestions and contributions are welcome through the individual project repositories.
