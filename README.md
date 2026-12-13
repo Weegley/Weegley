@@ -22,9 +22,9 @@ A portable graphical interface for Microsoft DiskPart. Prepare GPT and MBR disks
 
 A lightweight Windows system tray utility that monitors the Recycle Bin, displays its file count and total size, and automatically empties it when a configurable size threshold is exceeded. Includes cleanup notifications and English and Russian localization.
 
-[Releases](https://github.com/Weegley/NanoBin/releases) · [Source code and documentation](https://github.com/Weegley/NanoBin)
+[Official website](https://weegley.github.io/NanoBin/) · [Download](https://github.com/Weegley/NanoBin/releases/latest) · [Source code](https://github.com/Weegley/NanoBin)
 
-<a href="https://github.com/Weegley/NanoBin"><img src="https://github.com/user-attachments/assets/e4ae68eb-f625-4fe7-87b1-708765870720" width="340" alt="NanoBin Windows Recycle Bin monitor and automatic cleanup settings"></a>
+<a href="https://weegley.github.io/NanoBin/"><img src="https://github.com/user-attachments/assets/e4ae68eb-f625-4fe7-87b1-708765870720" width="340" alt="NanoBin Windows Recycle Bin monitor and automatic cleanup settings"></a>
 
 ---
 
