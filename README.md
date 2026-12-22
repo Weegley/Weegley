@@ -26,6 +26,14 @@ A lightweight Windows system tray utility that monitors the Recycle Bin, display
 
 <a href="https://weegley.github.io/NanoBin/"><img src="https://github.com/user-attachments/assets/e4ae68eb-f625-4fe7-87b1-708765870720" width="340" alt="NanoBin Windows Recycle Bin monitor and automatic cleanup settings"></a>
 
+## Quota Desktop — Dualog Client for Ship Crews
+
+A bilingual portable Windows client for managing Dualog crew internet sessions. Track remaining data and session time, renew connections automatically, and manage LAN and Wi-Fi profiles. Supports Windows 10 22H2 and Windows 11 x64.
+
+[Official website](https://weegley.github.io/QuotaDesktop/) · [Download](https://github.com/Weegley/QuotaDesktop/releases/latest) · [Source code](https://github.com/Weegley/QuotaDesktop)
+
+<a href="https://weegley.github.io/QuotaDesktop/"><img src="https://weegley.github.io/QuotaDesktop/screenshots/internet-en.png" width="440" alt="Quota Desktop Dualog session and quota overview"></a>
+
 ---
 
 Bug reports, suggestions and contributions are welcome through the individual project repositories.
