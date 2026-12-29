@@ -1,0 +1,17 @@
+name: Sync TinyHotspot size
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '29 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tinyhotspot-size
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    uses: Weegley/TinyHotspot/.github/workflows/SyncListings.yml@36ff21f2d2a9affc385c4415251b94de89a9d6f3
