@@ -38,7 +38,7 @@ Optional [traffic monitoring](https://weegley.github.io/QuotaDesktop/#monitoring
 
 ## TinyHotspot — Windows Mobile Hotspot in the tray
 
-**Just 22 KB.** Start sharing Wi-Fi at sign-in, see the connected device count and restore the hotspot if Windows turns it off. A single portable EXE for Windows 10 and 11 x64.
+**Just 23 KB.** Start sharing Wi-Fi at sign-in, see the connected device count and restore the hotspot if Windows turns it off. A single portable EXE for Windows 10 and 11 x64.
 
 [Official website](https://weegley.github.io/TinyHotspot/) · [Download](https://github.com/Weegley/TinyHotspot/releases/latest) · [Source code](https://github.com/Weegley/TinyHotspot)
 
