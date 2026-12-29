@@ -28,7 +28,9 @@ A lightweight Windows system tray utility that monitors the Recycle Bin, display
 
 ## Quota Desktop — Dualog Client for Ship Crews
 
-A bilingual portable Windows client for managing Dualog crew internet sessions. Track remaining data and session time, renew connections automatically, and manage LAN and Wi-Fi profiles. Supports Windows 10 22H2 and Windows 11 x64.
+A portable Dualog client for Windows 10 22H2 and Windows 11 x64, available in English and Russian. Check your remaining quota, renew sessions automatically and switch between wired and Wi-Fi profiles. Get alerts when a new device connects to your account.
+
+Optional [traffic monitoring](https://weegley.github.io/QuotaDesktop/#monitoring) shows which apps and Windows services used data on this PC. Compare [hourly usage](https://weegley.github.io/QuotaDesktop/screenshots/monitoring-en.png) with the quota charged across all your devices, and exclude local traffic from the app totals.
 
 [Official website](https://weegley.github.io/QuotaDesktop/) · [Download](https://github.com/Weegley/QuotaDesktop/releases/latest) · [Source code](https://github.com/Weegley/QuotaDesktop)
 
