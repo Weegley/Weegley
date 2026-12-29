@@ -34,6 +34,14 @@ A bilingual portable Windows client for managing Dualog crew internet sessions. 
 
 <a href="https://weegley.github.io/QuotaDesktop/"><img src="https://weegley.github.io/QuotaDesktop/screenshots/internet-en.png" width="440" alt="Quota Desktop Dualog session and quota overview"></a>
 
+## TinyHotspot — Windows Mobile Hotspot in the tray
+
+Start sharing Wi-Fi at sign-in, see the connected device count and restore the hotspot if Windows turns it off. A single portable EXE for Windows 10 and 11 x64.
+
+[Official website](https://weegley.github.io/TinyHotspot/) · [Download](https://github.com/Weegley/TinyHotspot/releases/latest) · [Source code](https://github.com/Weegley/TinyHotspot)
+
+<a href="https://weegley.github.io/TinyHotspot/"><img src="https://weegley.github.io/TinyHotspot/screenshots/menu-en.png" width="299" alt="TinyHotspot tray menu showing a sample device count"></a>
+
 ---
 
 Bug reports, suggestions and contributions are welcome through the individual project repositories.
